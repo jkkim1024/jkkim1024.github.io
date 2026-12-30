@@ -1,19 +1,14 @@
-# [Apollo: Jade website template](http://buckymaler.com/apollo)
+# NEXUS — Junkyu Kim, Ph.D.
 
-### [Featured on Freebiesbug](http://freebiesbug.com/code-stuff/apollo-one-page-html-template-photographers/)
+Personal academic portfolio of Junkyu Kim, researcher at RIST.
 
-Apollo is a minimal, thoughtfully designed single page website template, and serves as the perfect showcase for a professional photographer.
+Website: https://jkkim1024.github.io/
 
-Here you can find the original [PSD](https://symu.co/freebies/templates-4/apollo-psd-template/)
-by Jakub Kowalczyk.
+- Research interests and philosophy
+- Education and career
+- Publications, scholarly profiles, and a downloadable academic CV
+- Personal research agenda
 
-This project was developed with Jade, Sass, and jQuery.
+Built with plain HTML, CSS, and a small mobile navigation enhancement. The site does not require a build step.
 
-Performance basics are covered: assets are minified into single CSS and JS files, and the images are optimized.
-
-[LIVE PREVIEW](http://buckymaler.com/apollo)
-
-## Misc:
-
-* Follow Bucky: [Twitter](https://twitter.com/BuckyMaler), [GitHub](https://github.com/BuckyMaler)
-* Follow Jakub: [Twitter](https://twitter.com/jakubdesign)
+The prior Apollo template and its MIT license remain in the repository. Its original README and the complete previous website are preserved on the `backup/pre-nexus-2026-12-31` branch. This is a personal academic site, not an institutional website.
